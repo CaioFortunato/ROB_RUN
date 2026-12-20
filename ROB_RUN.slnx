@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ROB_RUN.vcxproj" Id="e4701c7f-a5bf-4461-85b9-9a9a101bfde3" />
+</Solution>
